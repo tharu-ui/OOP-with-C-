@@ -1,107 +1,162 @@
-# Assignment 1 – C++ Programs
+# ASSIGNMENT 1 – CITY SMART-PARKING WALLET SYSTEM
 
-Compile each file using:
-`g++ -std=c++17 -Wall -Wextra filename.cpp -o program`
+## Student Details
 
-Run on Windows:
-`program.exe`
+- **Name:** D.S. Tharuniya Priya
+- **Register Number:** 192511317
+- **Department:** Computer Science and Engineering
+- **Institution:** SIMATS Engineering
+- **Course Outcome:** CO1
+- **Assignment:** Design, Implement and Validate the Fee Logic of a City Smart-Parking Wallet System
+- **Submission Date:** 31-12-2026
 
-## Task 1
-Theory/design task in the PDF. No separate C++ program is specified.
+## GitHub Repository
 
-## Task 2 – constants.cpp
-Input: None.
-Output:
-Two-wheeler rate: 1500 paise
-Car rate: 3000 paise
-Bus rate: 6000 paise
-Surcharge: 25%
-Minimum balance: 10000 paise
+https://github.com/tharu-ui/OOP-with-C-
 
-## Task 3 – data_types.cpp
-Input: None.
-Output: Prints sizeof values and integer limits. Sizes/ranges depend on compiler/platform.
+## Objective
 
-## Task 3 – money_precision.cpp
-Input: None.
-Output: Prints the result of repeated double additions and the integer-paise total. The double value may show a small representation error.
+To analyse, design, implement and validate a City Smart-Parking Wallet System using C++. This assignment covers object-oriented programming, C++ tokens, constants, data types, type conversions, operators, control structures, input/output operations and parking fee calculations.
 
-## Task 4 – implicit_conversions.cpp
-Input: None.
-Expected output:
-3 3.4
-C 69
-1 true
-s >= u
+## Software Requirements
 
-## Task 5 – operators_precedence.cpp
-Input: None.
-Expected output:
-22 30
-11 5 5
-5 3
-4 1 -4 -1
-13
+- **Programming Language:** C++
+- **Compiler:** GCC (g++)
+- **Standard:** C++17
+- **Compilation Command:**
 
-## Task 6 – control_structures.cpp
-Input: None; three sessions are already stored in the program.
-Expected output:
-Fee Rs 30.00 balance Rs 270.00
-Fee Rs 112.50 balance Rs 157.50
-Denied (low balance) balance Rs 157.50
+```bash
+g++ -std=c++17 -Wall -Wextra filename.cpp -o program
+```
 
-## Task 7 – procedural_wallet.cpp
-Input: None.
-Output:
-Payment successful
-Remaining balance: Rs. 350
+- **Execution Command (Windows):**
 
-## Task 7 – oop_wallet.cpp
-Input: None.
-Output:
-Payment successful
-Remaining balance: Rs. 350
+```bash
+program.exe
+```
 
-## Task 8 – safe_input_report.cpp
-Sample input (enter one value at each prompt):
-2
-3
-500
+## Assignment Tasks
 
-Expected report:
------ PARKING REPORT -----
-Parking hours : 3
-Parking fee : Rs. 90.00
-Wallet balance: Rs. 500.00
-Status          : Exit allowed
+| Task | Description | Files |
+|---|---|---|
+| Task 1 | Object-Oriented Analysis | Theory and design |
+| Task 2 | Tokens and Constants | `constants.cpp` |
+| Task 3 | Data Types and Compatibility | `data_types.cpp`, `money_precision.cpp` |
+| Task 4 | Implicit Conversions | `implicit_conversions.cpp` |
+| Task 5 | Operators and Precedence | `operators_precedence.cpp` |
+| Task 6 | Control Structures | `control_structures.cpp` |
+| Task 7 | Procedural vs Object-Oriented Programming | `procedural_wallet.cpp`, `oop_wallet.cpp` |
+| Task 8 | Input and Output | `safe_input_report.cpp` |
+| Task 9 | Implementation and Testing | `parking_fee_exact.cpp` |
+| Task 10 | Expectation vs Execution | `task10.cpp` |
+| Task 11 | Final Recommendation | `task11.cpp` |
+| Task 12 | Day-4 Design Challenge | `task12.cpp` |
 
-To test invalid input, enter `abc` for vehicle type, then 2; enter -2 for hours, then 3; then enter 500.
+## Folder Structure
 
-## Task 9 – parking_fee_exact.cpp
-Sample input:
-2
-60
-12
-500
+```text
+OOP-with-C-/
+│
+├── Task01/
+│   └── Object-Oriented Analysis
+│
+├── Task02/
+│   └── constants.cpp
+│
+├── Task03/
+│   ├── data_types.cpp
+│   └── money_precision.cpp
+│
+├── Task04/
+│   └── implicit_conversions.cpp
+│
+├── Task05/
+│   └── operators_precedence.cpp
+│
+├── Task06/
+│   └── control_structures.cpp
+│
+├── Task07/
+│   ├── procedural_wallet.cpp
+│   └── oop_wallet.cpp
+│
+├── Task08/
+│   └── safe_input_report.cpp
+│
+├── Task09/
+│   └── parking_fee_exact.cpp
+│
+├── Task10/
+│   └── task10.cpp
+│
+├── Task11/
+│   └── task11.cpp
+│
+├── Task12/
+│   └── task12.cpp
+│
+└── README.md
+```
 
-Expected output:
------ PARKING REPORT -----
-Parking hours: 1
-Parking fee: Rs. 30.00
-Exit allowed
-Remaining balance: Rs. 470.00
+## How to Compile and Run
 
-Peak-hour sample input:
-1
-60
-9
-500
+Open the terminal in the respective task folder.
 
-Expected output:
------ PARKING REPORT -----
-Parking hours: 1
-Parking fee: Rs. 18.75
-Exit allowed
-Remaining balance: Rs. 481.25
+**Example – Task 10:**
 
-Note: Task 9 uses integer paise for the wallet balance so that fractional-rupee fees such as Rs. 18.75 are deducted exactly. This fixes a precision issue in the PDF's sample code, which stores balance as an integer number of rupees and subtracts `fee / 100`.
+```bash
+g++ -std=c++17 -Wall -Wextra task10.cpp -o task10
+task10.exe
+```
+
+**Example – Task 11:**
+
+```bash
+g++ -std=c++17 -Wall -Wextra task11.cpp -o task11
+task11.exe
+```
+
+**Example – Task 12:**
+
+```bash
+g++ -std=c++17 -Wall -Wextra task12.cpp -o task12
+task12.exe
+```
+
+For other tasks, use the corresponding source filename and executable name.
+
+## Key Concepts Applied
+
+- Classes and objects
+- Encapsulation and object-oriented design
+- C++ tokens, keywords and identifiers
+- `const` and `constexpr`
+- Data types and type compatibility
+- Implicit type conversions
+- Arithmetic, relational and logical operators
+- Operator precedence
+- Conditional statements and loops
+- Procedural and object-oriented programming
+- Safe input handling and formatted output
+- Integer-based monetary calculations
+- Enumerations and centralised rate tables
+- Wallet balance validation
+- Peak-hour surcharge and weekend discount
+- Monthly parking permit logic
+
+## Testing and Validation
+
+The programs are tested using suitable inputs and outputs to verify:
+
+- Correct vehicle-based parking fee calculation.
+- Correct application of peak-hour surcharge.
+- Proper handling of weekend discounts.
+- Minimum wallet balance validation.
+- Handling of invalid inputs.
+- Accurate monetary calculations using integer paise.
+- Handling of large session totals and integer limits.
+- Monthly permit and vehicle-category logic.
+
+## Conclusion
+
+All twelve tasks address the design and implementation of the City Smart-Parking Wallet System using C++. The assignment demonstrates the practical application of programming fundamentals and object-oriented concepts. The final design improves code organisation, monetary accuracy, validation and extensibility for additional parking features.
